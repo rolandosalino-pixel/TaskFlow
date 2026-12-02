@@ -1,0 +1,17 @@
+# Packages (we don't install any, but this keeps GitHub clean)
+node_modules/
+
+# Private settings files (never upload these)
+.env
+.env.*
+
+# Vercel local folder
+.vercel/
+
+# Computer-generated files
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor settings
+.vscode/
